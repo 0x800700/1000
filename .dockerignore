@@ -1,0 +1,9 @@
+.git
+.ssh
+node_modules
+dist
+preview*.png
+scripts
+.agents
+*.log
+.DS_Store

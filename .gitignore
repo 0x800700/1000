@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.ssh/
+.agents/
+scripts/
+GEMINI.md
+*.key
+*.pem
+*.log
+.env
+.env.local
+.DS_Store
+preview*.png
+coverage/

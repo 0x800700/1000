@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #08080a;
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: uiFadeIn 220ms ease-out both;
+  }
+
+  .animate-zoom-in {
+    animation: uiZoomIn 220ms ease-out both;
+  }
+
+  .animate-slide-up {
+    animation: uiSlideUp 220ms ease-out both;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 9999px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(217, 119, 6, 0.55);
+    border-radius: 9999px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(245, 158, 11, 0.8);
+  }
+}
+
+@keyframes uiFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes uiZoomIn {
+  from { opacity: 0; scale: 0.95; }
+  to { opacity: 1; scale: 1; }
+}
+
+@keyframes uiSlideUp {
+  from { opacity: 0; translate: 0 10px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes flyToLeftBot {
+  0% {
+    transform: translate(0, 200px) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-480px, -280px) rotate(-35deg) scale(0.3);
+    opacity: 0;
+  }
+}
+
+@keyframes flyToRightBot {
+  0% {
+    transform: translate(0, 200px) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(480px, -280px) rotate(35deg) scale(0.3);
+    opacity: 0;
+  }
+}
+
+@keyframes flyFromLeftToPlayer {
+  0% {
+    transform: translate(-480px, -280px) rotate(-35deg) scale(0.35);
+    opacity: 0.4;
+  }
+  100% {
+    transform: translate(0, 220px) rotate(0deg) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes flyFromRightToPlayer {
+  0% {
+    transform: translate(480px, -280px) rotate(35deg) scale(0.35);
+    opacity: 0.4;
+  }
+  100% {
+    transform: translate(0, 220px) rotate(0deg) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes flyFromLeftToRight {
+  0% {
+    transform: translate(-480px, -280px) scale(0.4);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(480px, -280px) scale(0.4);
+    opacity: 0;
+  }
+}
+
+@keyframes flyFromRightToLeft {
+  0% {
+    transform: translate(480px, -280px) scale(0.4);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-480px, -280px) scale(0.4);
+    opacity: 0;
+  }
+}
